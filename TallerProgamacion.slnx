@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../TallerProgramacion.Domain/TallerProgramacion.Domain.csproj" />
+  <Project Path="../TallerProgramacion.Infrastructure/TallerProgramacion.Infrastructure.csproj" />
+  <Project Path="../TallerProgrmacion.Application/TallerProgrmacion.Application.csproj" />
+  <Project Path="TallerProgramacion.Presentacion.csproj" />
+</Solution>
